@@ -1,0 +1,6 @@
+# GitHub Pages (Jekyll): no publicar la documentación del repo.
+exclude:
+  - AGENTS.md
+  - CLAUDE.md
+  - README.md
+  - docs/
